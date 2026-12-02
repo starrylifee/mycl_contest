@@ -97,6 +97,11 @@ export default function TeacherDashboard() {
             교사 Google 계정으로 로그인
           </button>
           <p className="text-xs text-gray-400">교사 계정으로만 로그인 가능합니다</p>
+          <div aria-label="앱 운영 및 정책" role="navigation" data-apptteul-footer="mycl-contest" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'baseline', gap: '4px 14px', marginTop: '12px', padding: '8px 0', fontSize: '13px', lineHeight: 1.6 }}>
+          <span><a href="https://apptteul.vercel.app/" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>앱뜰</a>의 교육용 앱</span>
+          <a href="https://apptteul.vercel.app/policies/mycl-contest/privacy" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>개인정보 처리방침</a>
+          <a href="https://apptteul.vercel.app/policies/mycl-contest/terms" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>이용약관</a>
+        </div>
         </div>
       </div>
     )
@@ -266,6 +271,11 @@ export default function TeacherDashboard() {
           )
         )}
       </main>
+      <div aria-label="앱 운영 및 정책" role="navigation" data-apptteul-footer="mycl-contest" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'baseline', gap: '4px 14px', marginTop: '12px', padding: '8px 0', fontSize: '13px', lineHeight: 1.6 }}>
+          <span><a href="https://apptteul.vercel.app/" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>앱뜰</a>의 교육용 앱</span>
+          <a href="https://apptteul.vercel.app/policies/mycl-contest/privacy" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>개인정보 처리방침</a>
+          <a href="https://apptteul.vercel.app/policies/mycl-contest/terms" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>이용약관</a>
+        </div>
 
       {/* 토스트 */}
       {toast && (
