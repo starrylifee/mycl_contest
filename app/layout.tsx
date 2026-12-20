@@ -1,3 +1,4 @@
+import TeacherFooterScript from 'next/script';
 import type { Metadata } from 'next'
 import './globals.css'
 import { AuthProvider } from '@/contexts/AuthContext'
@@ -12,6 +13,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="ko">
       <body className="bg-gray-50 min-h-screen">
         <AuthProvider>{children}</AuthProvider>
+        <TeacherFooterScript src="/teacher-footer.js" strategy="afterInteractive" />
       </body>
     </html>
   )
